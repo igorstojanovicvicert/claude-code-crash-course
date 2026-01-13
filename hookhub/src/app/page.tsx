@@ -1,6 +1,6 @@
 import HookCard from '@/components/HookCard';
 import Footer from '@/components/Footer';
-import HeroTerminal from '@/components/heros/HeroTerminal';
+import HeroAnthropic from '@/components/heros/HeroAnthropic';
 import { Hook } from '@/types/hook';
 import hooksData from '@/data/hooks.json';
 
@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[var(--background)]">
       {/* Hero */}
-      <HeroTerminal />
+      <HeroAnthropic />
 
       {/* Header */}
       <header className="border-b border-[var(--border)] bg-[var(--background)]/80 backdrop-blur-sm sticky top-0 z-50">
